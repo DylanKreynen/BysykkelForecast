@@ -47,7 +47,7 @@ FORECAST_DAYS  = 9
 # Total trips taken in the previous calendar year.
 # Update this value each January once the annual Bysykkel data is available.
 # (hardcoded here because the dataset is not included on the GitHub repo)
-PREV_YEAR_TRIPS = 1112055   # 2025 total
+PREV_YEAR_TRIPS = 1136062   # 2026 total
 
 
 # ── Model ──────────────────────────────────────────────────────────────────────
